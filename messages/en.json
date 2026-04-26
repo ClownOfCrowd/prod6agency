@@ -1,0 +1,160 @@
+{
+  "brand": {
+    "name": "Lumina Estates",
+    "tagline": "Private real estate advisory"
+  },
+  "nav": {
+    "home": "Home",
+    "listings": "Listings",
+    "agents": "Agents",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "common": {
+    "viewDetails": "View details",
+    "favorite": "Favorite",
+    "favorited": "Saved",
+    "bedrooms": "Bedrooms",
+    "rooms": "Rooms",
+    "size": "Size",
+    "type": "Type",
+    "price": "Price",
+    "year": "Year",
+    "all": "All",
+    "search": "Search",
+    "reset": "Reset",
+    "contactAgent": "Contact agent",
+    "exploreListings": "Explore listings",
+    "backToListings": "Back to listings",
+    "location": "Location",
+    "language": "Language",
+    "from": "From",
+    "to": "to",
+    "close": "Close"
+  },
+  "types": {
+    "penthouse": "Penthouse",
+    "villa": "Villa",
+    "apartment": "Apartment",
+    "townhouse": "Townhouse"
+  },
+  "home": {
+    "eyebrow": "Curated Prime Portfolio",
+    "title": "Properties designed for legacy living",
+    "subtitle": "A boutique advisory for exceptional residences, off-market opportunities, and investor-grade intelligence.",
+    "searchTitle": "Start your search",
+    "searchHint": "Discover curated homes by location, budget, and property type.",
+    "featured": "Featured properties",
+    "featuredSubtitle": "Handpicked opportunities in the most resilient premium markets.",
+    "insights": "Market insights",
+    "insightsSubtitle": "Data-backed signals for better decisions in high-value real estate.",
+    "ctaTitle": "Plan your next acquisition with our advisory team",
+    "ctaText": "From discovery to closing, we manage your purchase with discretion and precision.",
+    "ctaButton": "Book a private consultation"
+  },
+  "listings": {
+    "title": "Portfolio listings",
+    "subtitle": "Filter by price, bedrooms, type, and area to find your next address.",
+    "filters": "Filters",
+    "minPrice": "Min price",
+    "maxPrice": "Max price",
+    "minBedrooms": "Min bedrooms",
+    "minSize": "Min size (sqm)",
+    "openFilters": "Open filters",
+    "results": "{count} properties"
+  },
+  "property": {
+    "overview": "Overview",
+    "highlights": "Highlights",
+    "locationDescription": "Location perspective",
+    "gallery": "Gallery",
+    "agentTitle": "Assigned advisor",
+    "ctaTitle": "Interested in a private viewing?",
+    "ctaText": "Share your preferred schedule and funding profile, and our team will prepare a private tour.",
+    "ctaButton": "Request a private viewing"
+  },
+  "agents": {
+    "title": "Advisory team",
+    "subtitle": "Senior specialists with deep market access and discreet execution standards.",
+    "areas": "Focus areas",
+    "specialization": "Specialization",
+    "experience": "Experience",
+    "years": "years"
+  },
+  "about": {
+    "title": "A modern real estate advisory",
+    "subtitle": "We blend editorial curation, market intelligence, and white-glove execution.",
+    "p1": "Lumina Estates serves clients who value design, privacy, and long-term capital efficiency.",
+    "p2": "Our model is intentionally selective: fewer mandates, deeper research, stronger outcomes.",
+    "p3": "From primary residences to strategic investment assets, we deliver clear recommendations with measurable confidence.",
+    "p4": "Our values are discretion, architectural quality, and strategic clarity at every milestone of the transaction.",
+    "p5": "We work as a compact senior team: one mandate, one strategy, one accountable execution standard.",
+    "stats1": "Transactions closed",
+    "stats2": "Average negotiation gain",
+    "stats3": "Client retention"
+  },
+  "trust": {
+    "years": "Years in business",
+    "sold": "Properties sold",
+    "clients": "Private clients advised"
+  },
+  "testimonials": {
+    "title": "Client testimonials",
+    "subtitle": "Long-term clients choose Lumina for disciplined advisory and consistent execution quality.",
+    "t1": {
+      "quote": "We relocated our family between London and Madrid with zero operational friction. Lumina managed every phase, from shortlist strategy to final legal coordination, with remarkable calm and precision.",
+      "name": "Elena M.",
+      "meta": "Entrepreneur, cross-border purchase"
+    },
+    "t2": {
+      "quote": "Their investment lens was extremely practical: neighborhood momentum, downside protection, and realistic rental assumptions. The asset closed above our underwriting target within the first year.",
+      "name": "Michael R.",
+      "meta": "Family office representative"
+    },
+    "t3": {
+      "quote": "What impressed us most was discretion. Communication stayed concise, negotiations were handled intelligently, and we felt represented at every moment of the process.",
+      "name": "Natalia K.",
+      "meta": "Private buyer, waterfront residence"
+    }
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "q1": {
+      "question": "What does the buying process look like with Lumina Estates?",
+      "answer": "We start with a strategy session, align target areas and budget, curate a shortlist, perform legal and technical due diligence, and manage negotiations until closing and handover."
+    },
+    "q2": {
+      "question": "How are advisory fees structured?",
+      "answer": "Our fee model is transparent and mandate-based. Depending on the market and transaction size, it can include a fixed retainer and a success component agreed upfront."
+    },
+    "q3": {
+      "question": "How long does a premium acquisition usually take?",
+      "answer": "Most transactions close within 4 to 10 weeks after property selection. Off-market and multi-jurisdiction deals can take longer due to legal complexity."
+    }
+  },
+  "contact": {
+    "title": "Let us shape your next move",
+    "subtitle": "Tell us your preferred location, budget, and timeline. Our advisory desk replies within one business day.",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "budget": "Budget range",
+    "submit": "Send inquiry",
+    "office": "Office",
+    "phone": "Phone",
+    "hours": "Hours",
+    "hoursValue": "Mon-Fri, 09:00-19:00",
+    "success": "Thank you. Our team will contact you soon.",
+    "errorRequired": "Please fill in this field.",
+    "errorEmail": "Please enter a valid email address."
+  },
+  "cookies": {
+    "text": "We use cookies to personalize saved listings and improve your experience.",
+    "accept": "Accept"
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "privacy": "Privacy",
+    "terms": "Terms"
+  }
+}

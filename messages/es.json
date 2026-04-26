@@ -1,0 +1,160 @@
+{
+  "brand": {
+    "name": "Lumina Estates",
+    "tagline": "Asesoría inmobiliaria privada"
+  },
+  "nav": {
+    "home": "Inicio",
+    "listings": "Propiedades",
+    "agents": "Agentes",
+    "about": "Nosotros",
+    "contact": "Contacto"
+  },
+  "common": {
+    "viewDetails": "Ver detalles",
+    "favorite": "Favorito",
+    "favorited": "Guardado",
+    "bedrooms": "Dormitorios",
+    "rooms": "Habitaciones",
+    "size": "Superficie",
+    "type": "Tipo",
+    "price": "Precio",
+    "year": "Año",
+    "all": "Todos",
+    "search": "Buscar",
+    "reset": "Restablecer",
+    "contactAgent": "Contactar al agente",
+    "exploreListings": "Explorar propiedades",
+    "backToListings": "Volver a propiedades",
+    "location": "Ubicación",
+    "language": "Idioma",
+    "from": "Desde",
+    "to": "hasta",
+    "close": "Cerrar"
+  },
+  "types": {
+    "penthouse": "Ático",
+    "villa": "Villa",
+    "apartment": "Apartamento",
+    "townhouse": "Townhouse"
+  },
+  "home": {
+    "eyebrow": "Portafolio prime curado",
+    "title": "Propiedades diseñadas para patrimonio y estilo de vida",
+    "subtitle": "Asesoría boutique para residencias excepcionales, oportunidades off-market e inteligencia de inversión.",
+    "searchTitle": "Inicia tu búsqueda",
+    "searchHint": "Descubre viviendas curadas por ubicación, presupuesto y tipo de propiedad.",
+    "featured": "Propiedades destacadas",
+    "featuredSubtitle": "Oportunidades seleccionadas en los mercados premium más sólidos.",
+    "insights": "Insights de mercado",
+    "insightsSubtitle": "Señales respaldadas por datos para mejores decisiones en real estate de alto valor.",
+    "ctaTitle": "Planifica tu próxima adquisición con nuestro equipo",
+    "ctaText": "Desde el descubrimiento hasta el cierre, gestionamos la compra con discreción y precisión.",
+    "ctaButton": "Reservar consulta privada"
+  },
+  "listings": {
+    "title": "Listado de portafolio",
+    "subtitle": "Filtra por precio, dormitorios, tipo y superficie para encontrar tu próxima dirección.",
+    "filters": "Filtros",
+    "minPrice": "Precio mínimo",
+    "maxPrice": "Precio máximo",
+    "minBedrooms": "Dormitorios mínimos",
+    "minSize": "Superficie mínima (m2)",
+    "openFilters": "Abrir filtros",
+    "results": "{count} propiedades"
+  },
+  "property": {
+    "overview": "Resumen",
+    "highlights": "Destacados",
+    "locationDescription": "Perspectiva de ubicación",
+    "gallery": "Galería",
+    "agentTitle": "Asesor asignado",
+    "ctaTitle": "¿Te interesa una visita privada?",
+    "ctaText": "Comparte tu agenda preferida y perfil financiero, y prepararemos un tour privado.",
+    "ctaButton": "Solicitar visita privada"
+  },
+  "agents": {
+    "title": "Equipo de asesoría",
+    "subtitle": "Especialistas senior con acceso profundo al mercado y ejecución discreta.",
+    "areas": "Áreas de enfoque",
+    "specialization": "Especialización",
+    "experience": "Experiencia",
+    "years": "años"
+  },
+  "about": {
+    "title": "Una asesoría inmobiliaria moderna",
+    "subtitle": "Combinamos curaduría editorial, inteligencia de mercado y ejecución white-glove.",
+    "p1": "Lumina Estates atiende a clientes que valoran diseño, privacidad y eficiencia de capital a largo plazo.",
+    "p2": "Nuestro modelo es intencionalmente selectivo: menos mandatos, más investigación, mejores resultados.",
+    "p3": "Desde residencias principales hasta activos estratégicos de inversión, entregamos recomendaciones claras y medibles.",
+    "p4": "Nuestros valores son la discreción, la calidad arquitectónica y la claridad estratégica en cada etapa de la transacción.",
+    "p5": "Operamos como un equipo senior compacto: un mandato, una estrategia y un estándar de ejecución responsable.",
+    "stats1": "Transacciones cerradas",
+    "stats2": "Mejora promedio en negociación",
+    "stats3": "Retención de clientes"
+  },
+  "trust": {
+    "years": "Años en el mercado",
+    "sold": "Propiedades vendidas",
+    "clients": "Clientes privados asesorados"
+  },
+  "testimonials": {
+    "title": "Testimonios de clientes",
+    "subtitle": "Los clientes de largo plazo eligen Lumina por una asesoría disciplinada y una ejecución consistente.",
+    "t1": {
+      "quote": "Trasladamos a nuestra familia entre Londres y Madrid sin fricción operativa. Lumina gestionó cada fase, desde la estrategia de selección hasta la coordinación legal final, con calma y precisión excepcionales.",
+      "name": "Elena M.",
+      "meta": "Empresaria, compra internacional"
+    },
+    "t2": {
+      "quote": "Su mirada de inversión fue muy práctica: momentum del distrito, protección a la baja y supuestos realistas de renta. El activo superó nuestro objetivo de rendimiento en el primer año.",
+      "name": "Michael R.",
+      "meta": "Representante de family office"
+    },
+    "t3": {
+      "quote": "Lo que más valoramos fue la discreción. La comunicación fue clara, la negociación inteligente y nos sentimos bien representados en cada momento del proceso.",
+      "name": "Natalia K.",
+      "meta": "Compradora privada, residencia frente al mar"
+    }
+  },
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "q1": {
+      "question": "¿Cómo es el proceso de compra con Lumina Estates?",
+      "answer": "Comenzamos con una sesión estratégica, definimos zonas objetivo y presupuesto, curamos una shortlist, realizamos due diligence legal y técnico, y negociamos hasta el cierre y la entrega."
+    },
+    "q2": {
+      "question": "¿Cómo se estructuran los honorarios?",
+      "answer": "Nuestro modelo es transparente y basado en mandato. Según mercado y tamaño de la operación, puede incluir un retainer fijo y un componente de éxito pactado desde el inicio."
+    },
+    "q3": {
+      "question": "¿Cuánto tarda normalmente una adquisición premium?",
+      "answer": "La mayoría de operaciones cierra entre 4 y 10 semanas tras seleccionar la propiedad. Los acuerdos off-market o en varias jurisdicciones pueden requerir más tiempo por complejidad legal."
+    }
+  },
+  "contact": {
+    "title": "Diseñemos tu próximo movimiento",
+    "subtitle": "Cuéntanos tu ubicación ideal, presupuesto y plazo. Nuestro equipo responde en un día hábil.",
+    "name": "Nombre",
+    "email": "Correo",
+    "message": "Mensaje",
+    "budget": "Rango de presupuesto",
+    "submit": "Enviar consulta",
+    "office": "Oficina",
+    "phone": "Teléfono",
+    "hours": "Horario",
+    "hoursValue": "Lun-Vie, 09:00-19:00",
+    "success": "Gracias. Nuestro equipo se pondrá en contacto contigo pronto.",
+    "errorRequired": "Por favor completa este campo.",
+    "errorEmail": "Por favor ingresa un correo válido."
+  },
+  "cookies": {
+    "text": "Usamos cookies para personalizar propiedades guardadas y mejorar tu experiencia.",
+    "accept": "Aceptar"
+  },
+  "footer": {
+    "rights": "Todos los derechos reservados.",
+    "privacy": "Privacidad",
+    "terms": "Términos"
+  }
+}
